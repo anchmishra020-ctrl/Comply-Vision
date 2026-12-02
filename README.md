@@ -1,199 +1,196 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:2563EB,100:22C55E&height=190&section=header&text=ComplyVision&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=AI-powered%20regulatory%20compliance%20for%20packaged%20products&descAlignY=62&descSize=18&animation=fadeIn" alt="ComplyVision" width="100%" />
+# ComplyVision · Android App
 
-<a href="https://github.com/itsdhruvvarshney/complyvision-brahmashira">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=21&duration=2800&pause=800&color=38BDF8&center=true&vCenter=true&width=780&height=55&lines=Scan+labels.+Detect+violations.+Build+trust.;OCR+%2B+Computer+Vision+%2B+Explainable+AI.;Compliance+intelligence+for+web+and+mobile." alt="Animated ComplyVision tagline" />
-</a>
+**Scan a package. Understand it. Know if it is compliant.**
 
-<br>
+An AI-assisted Android app that reads product labels with OCR and computer vision, checks them against Indian
+regulatory requirements (Legal Metrology, FSSAI, BIS) with a deterministic rule engine, and uses Gemini to
+double-check what the machines could not read, then explains the result in plain language.
 
- ## **The Android app and web platform live in separate branches — select one below to get started.**
-
-<br>
-
-<a href="https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/app">
-  <img src="https://img.shields.io/badge/📱_EXPLORE_ANDROID-App_branch-22C55E?style=for-the-badge&labelColor=14532D&logo=android&logoColor=white&logoWidth=22" alt="Explore the Android app branch" height="48" />
-</a>
-
-
-
-<a href="https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/web">
-  <img src="https://img.shields.io/badge/🌐_EXPLORE_WEB-Web_branch-38BDF8?style=for-the-badge&labelColor=172554&logo=react&logoColor=white&logoWidth=22" alt="Explore the web branch" height="48" />
-</a>
-
-<br><br>
-
-ComplyVision reads product labels with **OCR and computer vision**, validates them against  
-**Legal Metrology, FSSAI, and BIS**, then uses **Gemini AI** to double-check and explain the result.
-
-<br>
-
-`OCR` &nbsp;•&nbsp; `Computer Vision` &nbsp;•&nbsp; `Rule Engine` &nbsp;•&nbsp; `Gemini AI` &nbsp;•&nbsp; `Indian Compliance`
+<sub>Kotlin · Jetpack Compose · CameraX · FastAPI · PaddleOCR · OpenCV · Supabase · Gemini</sub>
 
 </div>
----
 
-## The problem
-
-Every packet on a shelf must carry the right information: net quantity, MRP, manufacture and expiry dates, licence
-numbers, ingredients, warnings. The rules come from several authorities, differ by product category, and the print is
-tiny. Inspectors check by eye, businesses find out about mistakes after a product has shipped, and shoppers have no
-easy way to know what an ingredient list really means.
-
-## The idea
-
-Point a camera at the pack. ComplyVision reads the label, works out what kind of product it is, applies only the
-rules that product has to meet, and shows every finding with the **exact piece of the label that proves it**. One
-engine, three audiences:
-
-- **Consumers** get a plain-language explanation of what they are buying.
-- **Inspectors** get a fast, consistent, evidence-backed field tool.
-- **Businesses** get to pre-verify against FSSAI and BIS requirements before they submit or launch.
+> **Looking for the project overview or the web workspace?** See the
+> [`main` branch](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/main) and the
+> [`web` branch](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/web).
 
 ---
 
-## The app
+## Screenshots
 
 <table>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/app/docs/screenshots/01-home.jpg" width="190"><br><sub><b>Choose your mode</b></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/app/docs/screenshots/02-consumer-login.jpg" width="190"><br><sub><b>Consumer portal</b></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/app/docs/screenshots/04-business-portal.jpg" width="190"><br><sub><b>Business portal</b></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/app/docs/screenshots/06-organisation-login.jpg" width="190"><br><sub><b>Organisation login</b></sub></td>
+    <td align="center"><img src="docs/screenshots/01-home.jpg" width="210"><br><sub><b>Choose your mode</b></sub></td>
+    <td align="center"><img src="docs/screenshots/02-consumer-login.jpg" width="210"><br><sub><b>Consumer login</b></sub></td>
+    <td align="center"><img src="docs/screenshots/03-consumer-register.jpg" width="210"><br><sub><b>Consumer sign-up</b></sub></td>
+    <td align="center"><img src="docs/screenshots/04-business-portal.jpg" width="210"><br><sub><b>Business portal</b></sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/app/docs/screenshots/08-org-home.jpg" width="190"><br><sub><b>Organisation home</b></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/app/docs/screenshots/09-org-bis.jpg" width="190"><br><sub><b>BIS verification</b></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/app/docs/screenshots/10-org-fssai.jpg" width="190"><br><sub><b>Pre-FSSAI verification</b></sub></td>
-    <td align="center"><img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/app/docs/screenshots/05-officer-login.jpg" width="190"><br><sub><b>Legal Metrology officer</b></sub></td>
+    <td align="center"><img src="docs/screenshots/05-officer-login.jpg" width="210"><br><sub><b>Legal Metrology officer login</b></sub></td>
+    <td align="center"><img src="docs/screenshots/06-organisation-login.jpg" width="210"><br><sub><b>Organisation login</b></sub></td>
+    <td align="center"><img src="docs/screenshots/07-organisation-forgot-password.jpg" width="210"><br><sub><b>Forgot password</b></sub></td>
+    <td align="center"><img src="docs/screenshots/08-org-home.jpg" width="210"><br><sub><b>Organisation home</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="docs/screenshots/09-org-bis.jpg" width="210"><br><sub><b>BIS verification</b></sub></td>
+    <td align="center"><img src="docs/screenshots/10-org-fssai.jpg" width="210"><br><sub><b>Pre-FSSAI verification</b></sub></td>
+    <td align="center"><img src="docs/screenshots/11-org-profile.jpg" width="210"><br><sub><b>Organisation profile</b></sub></td>
+    <td></td>
   </tr>
 </table>
 
-The Android app has three portals and an accessibility mode:
+---
 
-| Portal | For | Highlights |
+## What the app does
+
+Packaged goods carry a lot of small print: net quantity, MRP, dates, licence numbers, ingredients, warnings.
+Checking all of it by eye is slow and error-prone. ComplyVision turns a photo (or several photos) of a pack into a
+structured, evidence-backed report: every declaration it found, every rule it applied, and the exact crop of the
+label that supports each finding.
+
+The same scanning engine powers three different experiences, each with its own login and its own data.
+
+| Portal | For | What they get |
 | --- | --- | --- |
-| **General Consumer** | Shoppers | Compliance check, every ingredient explained with a balanced health note, allergens, nutrition, expiry and shelf life, front-of-pack claims checked against the back, **Ask ComplyVision** chat, and side-by-side product comparison. Each user's scans are private. |
-| **Legal Metrology** | Inspectors and the Supreme Authority | Case assignment and scheduling, field inspections with the package scanner, review of uncertain rules, dashboards, and formal PDF / JSON reports. Numeral height is measured in millimetres using an ArUco scale card. |
-| **Organisation Pre-Verification** | Manufacturers, packers, importers, retailers | **BIS Verification** and **Pre-FSSAI Verification**, limited to the product categories each regulator governs, with cross-verification, missing-document checks and corrective recommendations. Organisations register on the website and log in to the app. |
-| **Accessibility Mode** | Visually impaired users | Voice-guided scanning. *In progress.* |
-
-**Multi-photo scanning.** Up to six photos of the same product (front, back, sides, documents) are analysed together
-as one product.
-
-## The web workspace
-
-The `web` branch is a **review workspace for package-label inspection**. A reviewer provides a package image; the
-analysis service validates it and runs OCR and image processing; extractors turn the text into candidate declarations
-such as product identity, quantity, price, dates, manufacturer and consumer-care details, together with the text
-evidence behind each one. The workspace then lets the reviewer:
-
-- view the image with **annotation tools and evidence overlays**,
-- search and filter declarations, each with a value, extraction confidence, status and rule context,
-- **correct values and flag issues**, and
-- export the result as JSON, CSV or a printable report.
-
-Declarations are shown as **Passed**, **Review** or **Failed**. Confidence describes extraction evidence, not legal
-certainty. The web workspace includes an Express account API for email OTP verification and a prototype
-registration flow. See the [`web` branch](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/web)
-for details.
+| **General Consumer** | Shoppers | Compliance check plus *product intelligence*: every ingredient explained, allergens, nutrition, expiry and shelf life, front-of-pack claims checked against the back, an **Ask ComplyVision** chat and side-by-side **product comparison**. |
+| **Business · Legal Metrology** | Inspectors and the Supreme Authority | Case assignment and scheduling, field inspections with the package scanner, review and re-scoring of uncertain rules, dashboards and formal PDF reports. |
+| **Business · Organisation Pre-Verification** | Manufacturers, packers, importers, retailers | **BIS Verification** and **Pre-FSSAI Verification** before a product reaches the market, restricted to the product categories each regulator actually governs, with corrective recommendations. |
+| **Accessibility Mode** | Visually impaired users | Voice-guided experience (opened by tapping the card or pressing volume-up three times). *In progress.* |
 
 ---
-# The Website
 
-<div align="center">
-  <h3>Explore the ComplyVision experience</h3>
-  <p><em>A visual tour of the platform's key screens</em></p>
-</div>
-
-<table align="center" cellspacing="18" cellpadding="0">
-  <tr>
-    <td align="center" valign="top">
-      <h4>Public homepage &amp; product demo</h4>
-      <a href="https://github.com/itsdhruvvarshney/complyvision-brahmashira/blob/web/docs/screenshots/complyvision-homepage-full.png">
-        <img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/web/docs/screenshots/complyvision-homepage-full.png" alt="ComplyVision homepage and product demo" width="480" loading="lazy">
-      </a>
-    </td>
-    <td align="center" valign="top">
-      <h4>Legal Metrology sign-in</h4>
-      <a href="https://github.com/itsdhruvvarshney/complyvision-brahmashira/blob/web/docs/screenshots/legal-metrology-sign-in.png">
-        <img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/web/docs/screenshots/legal-metrology-sign-in.png" alt="Legal Metrology sign-in" width="480" loading="lazy">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <h4>Inspection history</h4>
-      <a href="https://github.com/itsdhruvvarshney/complyvision-brahmashira/blob/web/docs/screenshots/inspection-history.png">
-        <img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/web/docs/screenshots/inspection-history.png" alt="Inspection history" width="480" loading="lazy">
-      </a>
-    </td>
-    <td align="center" valign="top">
-      <h4>Rule management</h4>
-      <a href="https://github.com/itsdhruvvarshney/complyvision-brahmashira/blob/web/docs/screenshots/rule-management.png">
-        <img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/web/docs/screenshots/rule-management.png" alt="Rule management" width="480" loading="lazy">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top">
-      <h4>Inspection reports</h4>
-      <a href="https://github.com/itsdhruvvarshney/complyvision-brahmashira/blob/web/docs/screenshots/inspection-reports.png">
-        <img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/web/docs/screenshots/inspection-reports.png" alt="Inspection reports" width="480" loading="lazy">
-      </a>
-    </td>
-    <td align="center" valign="top">
-      <h4>Inspector dashboard</h4>
-      <a href="https://github.com/itsdhruvvarshney/complyvision-brahmashira/blob/web/docs/screenshots/inspector-dashboard.png">
-        <img src="https://raw.githubusercontent.com/itsdhruvvarshney/complyvision-brahmashira/web/docs/screenshots/inspector-dashboard.png" alt="Inspector dashboard" width="480" loading="lazy">
-      </a>
-    </td>
-  </tr>
-</table>
-
-<br>
-
----
-## How it works
+## How a scan works
 
 ```mermaid
 flowchart LR
-    P[Photos of a package] --> V[Computer vision<br/>OpenCV]
-    V --> O[Text recognition<br/>PaddleOCR]
-    O --> X[Field extraction<br/>MRP · quantity · dates · licences]
-    X --> C[Product categoriser<br/>61 categories]
-    C --> R[Rule engine<br/>76 rules · deterministic]
-    R --> G[Gemini second look<br/>and explanation]
-    G --> OUT[Evidence-backed report<br/>web · mobile · PDF]
+    A[1-6 photos of one product] --> B[On-device checks<br/>type · size · crop]
+    B --> C1
+    subgraph AN[Analyzer service · FastAPI]
+        direction TB
+        C1[OpenCV<br/>straighten · repair glare · enhance] --> C2[PaddleOCR<br/>read text · re-read doubtful lines]
+        C2 --> C3[Field extraction<br/>MRP · quantity · dates · licences]
+        C3 --> C4[Categoriser<br/>61 product categories]
+        C4 --> C5[Rule engine<br/>76 rules · deterministic]
+        C5 --> C6[Gemini<br/>second look · analysis]
+    end
+    AN --> D[Evidence-backed report<br/>rules · crops · verdict]
+    D --> E[(Supabase<br/>saved per user)]
+    D --> F[PDF / JSON export]
 ```
 
-- **Categorise first, then check.** Each product is classified, then evaluated only against the rules of its
-  own category, from a catalogue spanning Legal Metrology, FSS, Drugs & Cosmetics, BIS and more. Each rule carries its
-  legal reference.
-- **Evidence for everything.** Every result is `PASS`, `FAIL`, `REVIEW` or `NOT_APPLICABLE`, with what was expected,
-  what was found, and a crop of the label that supports it.
-- **The rule engine has the final word.** Gemini helps read what OCR could not and explains results, but it cannot
-  override the deterministic rules for inspectors and organisations. For consumers it may confirm a declaration that
-  the OCR missed, only with proof quoted from the label.
-- **AI never blocks a result.** AI calls are time-boxed and spread over a pool of keys, so if the AI is slow or
-  unavailable the rule-based report is still delivered.
-- **Private by design.** Records live in Supabase behind Row Level Security with no direct table access; passwords are
-  hashed, sessions expire, and the AI keys stay on the server.
+1. **Capture.** Take photos with the in-app camera (focus-on-label guide, torch, tap-to-focus) or pick them from the
+   gallery. Up to six photos of the same product can be labelled front, back, side or document and analysed together.
+2. **Computer vision.** OpenCV measures image quality, straightens the pack, repairs glare and low contrast.
+   For inspectors, an ArUco scale card lets the app measure numeral height in millimetres. Consumers never see this step.
+3. **OCR and extraction.** PaddleOCR reads the label; low-confidence lines are re-read with a larger model, and
+   fields such as MRP, net quantity, dates, batch, FSSAI licence and veg/non-veg symbol are parsed.
+4. **Categorise, then check.** The product is classified into one of **61 categories**, and only the rules that apply
+   to that category are evaluated, from a catalogue of **76 rules** across Legal Metrology, FSS, Drugs & Cosmetics,
+   BIS and more. Every result is `PASS`, `FAIL`, `REVIEW` or `NOT_APPLICABLE`, with the expected value, what was
+   found, the legal reference and a cropped evidence image.
+5. **AI second look.** Gemini reads all the photos together and re-checks anything the OCR could not settle.
+
+### The rule engine always has the last word
+
+Gemini assists, it never replaces the deterministic rule engine.
+
+| | Consumer | Inspector and Organisation |
+| --- | --- | --- |
+| Gemini finds a declaration the OCR missed | The rule is turned to **AI verified · PASS**, with the quoted proof. | The engine's result stands; the rule is flagged **Check manually**. |
+| Physical measurements (numeral height, contrast, image quality) | Never overridable | Never overridable |
+| Anything Gemini quotes | Checked against the OCR text; an accusation needs proof printed on the label | Same |
+| Overall verdict | Strictly from the rules | **Passes at 75% compliance or above**; failed rules stay listed in the report |
 
 ---
 
-## Built with
+## Consumer portal highlights
 
-`Kotlin` · `Jetpack Compose` · `CameraX` · `React` · `FastAPI` · `PaddleOCR` · `OpenCV` · `Supabase / Postgres` ·
-`Gemini` · `Express`
+- **Ingredient intelligence:** every ingredient in order, with purpose, origin (natural, synthetic, mineral, processed),
+  typical uses, a balanced health note and who should be careful. Never "harmful because it is synthetic".
+- **Allergens and sensitivities,** nutrition observations, and **expiry intelligence** with remaining shelf life
+  calculated by the app, not guessed by the model.
+- **Claims check:** front claims such as "100% natural" or "no added sugar" are compared with the back label, and a claim
+  is only called misleading when the proof is quoted from the pack.
+- **Label transparency:** missing or unreadable information is shown separately from confirmed problems.
+- **Ask ComplyVision:** a chat that answers only from that product's scanned label and analysis.
+- **Compare two products** by ingredients, nutrition, allergens and compliance.
+- **Private history:** every scan is saved under the consumer's own account and can be reopened, exported or deleted.
 
-## Important
+## Business portals
 
-ComplyVision is a **decision-support tool**. It is not an official compliance certificate, legal advice or a
-replacement for an inspector's decision. OCR can misread labels, so uncertain findings are flagged for human review
-rather than guessed.
+**Legal Metrology.** Officer login, a Supreme Authority dashboard (inspections, inspectors, reports) and an inspector
+dashboard (assigned cases, history, reports). Inspectors scan packages against a case, settle `REVIEW` rules on the
+physical pack, submit findings, and export formal case or package reports as PDF or JSON.
+
+**Organisation Pre-Verification.** Organisations register on the ComplyVision website and log in to the app with
+their Organisation ID. They run *BIS* or *Pre-FSSAI* verifications on products; the category list is limited to what
+each regulator governs, the report carries the regulator's name, and Gemini adds cross-verification, inconsistencies,
+missing documents and corrective recommendations. Forgotten passwords are reset through a one-time link emailed by
+the ComplyVision Support Team.
 
 ---
+
+## Architecture
+
+| Layer | Technology |
+| --- | --- |
+| Mobile app | Kotlin, Jetpack Compose (Material 3), CameraX, on-device PDF generation |
+| Analyzer service | FastAPI, PaddleOCR, OpenCV, deterministic rule engine, Gemini |
+| Backend | Supabase (Postgres): authentication, protected records, one-time reset links |
+| Web registration | Static pages that call the same Supabase functions (`website/`) |
+
+### Security by design
+
+- Every database table has Row Level Security **with no policies** and no table grants. The app can only call
+  purpose-built `SECURITY DEFINER` functions, so it cannot read or write a table directly.
+- Passwords are stored as bcrypt hashes; repeated wrong logins temporarily lock the account.
+- Sessions use random tokens with an expiry, and each user can only ever read their own records.
+- Password-reset links are single-use, expire in 30 minutes and are stored only as hashes.
+- The **Gemini API keys never leave the analyzer**. They are not in the app, the database or the reports.
+
+### Gemini key pool
+
+The analyzer holds a pool of Gemini keys. Each request uses a random healthy key; a key that hits its quota rests
+and the request moves to another one, an invalid key is rejected, and a model that is unavailable falls back to the
+next model. AI calls are time-boxed, so a slow or exhausted AI never fails a scan: the rule-based result is always
+returned.
+
+---
+
+## Repository layout (`app` branch)
+
+```text
+app/                         Android application (Kotlin, Jetpack Compose)
+  src/main/java/.../         Portals, scanner, report views, PDF export, Supabase client
+analyzer/                    FastAPI analysis service
+  app/                       Pipeline, OCR, vision, categoriser, rule engine, Gemini
+  app/rules/                 61 categories and 76 rules with their legal references
+  tests/                     Automated tests for the pipeline, rules and Gemini handling
+supabase/                    SQL modules: officer, authority, inspector, rule engine,
+                             consumer and organisation, plus the reset-email Edge Function
+website/                     Organisation registration and password-reset pages
+docs/screenshots/            Screenshots used in this README
+```
+
+---
+
+## Status and honest limits
+
+- ComplyVision is a **decision-support tool**. Its reports are not an official compliance certificate or legal opinion,
+  and OCR can misread a label. Uncertain findings are marked for review instead of being guessed.
+- The current rule catalogue has a single BIS-specific rule (the BIS mark check); BIS verification therefore leans
+  on that rule plus the common label declarations. More BIS rules can be added to the catalogue.
+- Accessibility Mode is still a placeholder screen.
+- Organisation accounts in the demo database are fictional.
+
+## Branches
+
+| Branch | What it holds |
+| --- | --- |
+| [`main`](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/main) | Project overview for the web and the app |
+| [`web`](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/web) | The web workspace for package-label inspection |
+| [`app`](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/app) | This Android app, the analyzer service and the Supabase modules |
 
 <div align="center"><sub>Built by Team Brahma Shira · Safer products, healthier India.</sub></div>
