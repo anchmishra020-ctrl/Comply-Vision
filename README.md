@@ -1,20 +1,17 @@
 <div align="center">
 
-# ComplyVision · Android App
+# ComplyVision · Web and Android
 
 **Scan a package. Understand it. Know if it is compliant.**
 
-An AI-assisted Android app that reads product labels with OCR and computer vision, checks them against Indian
-regulatory requirements (Legal Metrology, FSSAI, BIS) with a deterministic rule engine, and uses Gemini to
-double-check what the machines could not read, then explains the result in plain language.
+ComplyVision includes a React web workspace and an Android app for packaged-product compliance. The web and Android
+projects keep their own source and build files, with separate analysis services and shared Supabase integrations.
 
 <sub>Kotlin · Jetpack Compose · CameraX · FastAPI · PaddleOCR · OpenCV · Supabase · Gemini</sub>
 
 </div>
 
-> **Looking for the project overview or the web workspace?** See the
-> [`main` branch](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/main) and the
-> [`web` branch](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/web).
+> The web client is in `frontend/`; the Android application is in `app/`.
 
 ---
 
@@ -159,12 +156,15 @@ returned.
 
 ---
 
-## Repository layout (`app` branch)
+## Repository layout
 
 ```text
+frontend/                    React web workspace (Vite)
+  src/                       Pages, components, services and Supabase client
+backend/analysis-service/    Web platform analysis API and validation tools
 app/                         Android application (Kotlin, Jetpack Compose)
   src/main/java/.../         Portals, scanner, report views, PDF export, Supabase client
-analyzer/                    FastAPI analysis service
+analyzer/                    Android app analysis service (FastAPI)
   app/                       Pipeline, OCR, vision, categoriser, rule engine, Gemini
   app/rules/                 61 categories and 76 rules with their legal references
   tests/                     Automated tests for the pipeline, rules and Gemini handling
@@ -185,12 +185,8 @@ docs/screenshots/            Screenshots used in this README
 - Accessibility Mode is still a placeholder screen.
 - Organisation accounts in the demo database are fictional.
 
-## Branches
+## Project layout
 
-| Branch | What it holds |
-| --- | --- |
-| [`main`](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/main) | Project overview for the web and the app |
-| [`web`](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/web) | The web workspace for package-label inspection |
-| [`app`](https://github.com/itsdhruvvarshney/complyvision-brahmashira/tree/app) | This Android app, the analyzer service and the Supabase modules |
+The web client and Android app are maintained in separate directories on `main`. Their source and build configuration remain independent.
 
-<div align="center"><sub>Built by Team Brahma Shira · Safer products, healthier India.</sub></div>
+
